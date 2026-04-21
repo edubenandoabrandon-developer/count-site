@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+   background: linear-gradient(#7aa8ff,#ff9aef);
+   color: white;
+}
+.container{
+    text-align: center;
+}
+#h2{
+    color: rgb(237, 233, 28);
+    margin-top: 15px;
+    font-family: monospace;
+    font-size: 40px;
+}
